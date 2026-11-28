@@ -36,7 +36,7 @@ public class SceneFade : MonoBehaviour
         float elapsedTime = 0;
         float elapsedPercentage = 0;
 
-        while (elapsedTime < 1)
+        while (elapsedTime < duration)
         {
             elapsedPercentage = elapsedTime / duration;
             _sceneFadeImage.color = Color.Lerp(startColor, targetColor, elapsedPercentage);

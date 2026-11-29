@@ -27,7 +27,7 @@ public class RankingUI : MonoBehaviour
 
             if (i == GameSession.LastRankPosition)
             {
-                line = $"<color=#F2C94C>{line}</color>";    // destaca o recorde recém-feito
+                line = $"<color=#F2C94C>{line}</color>";  
             }
 
             builder.AppendLine(line);

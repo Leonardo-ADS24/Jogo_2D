@@ -1,17 +1,12 @@
-using System.Collections;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-
     [SerializeField]
     private float _timeToWaitBeforeExit;
 
-
     [SerializeField]
-    private SceneController _sceneController;
-
+    private EndGameRankingController _endGameRanking;
 
     public void OnPlayerDied()
     {
@@ -20,6 +15,6 @@ public class GameManager : MonoBehaviour
 
     private void EndGame()
     {
-        _sceneController.LoadScene("Main Menu");
+        _endGameRanking.Open();
     }
 }

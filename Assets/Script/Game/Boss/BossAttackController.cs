@@ -58,6 +58,16 @@ public class BossAttackController : MonoBehaviour
     [SerializeField]
     private float _phaseTwoHealth = 0.5f;
 
+    [Header("Animação de morte")]
+    [SerializeField]
+    private Sprite[] _deathFrames;
+
+    [SerializeField]
+    private float _deathFrameTime = 0.18f;
+
+    [SerializeField]
+    private float _screenShakeStrength = 0.25f;   // 0 desliga o tremor de tela
+
     private HealthController _health;
     private BossMovement _movement;
     private Rigidbody2D _rigidbody;
@@ -253,7 +263,71 @@ public class BossAttackController : MonoBehaviour
         StartCoroutine(DeathSequence());
     }
 
+    /*  private IEnumerator DeathSequence()
+        {
+            for (int i = 0; i < 12; i++)
+            {
+                _graphics.color = i % 2 == 0 ? Color.red : Color.white;
+                yield return new WaitForSeconds(0.12f);
+            }
+
+            float t = 0f;
+            while (t < 1f)
+            {
+                t += Time.deltaTime;
+                _graphics.color = new Color(1f, 1f, 1f, 1f - t);
+                yield return null;
+            }
+
+            Destroy(gameObject);
+        }
+
+        */
     private IEnumerator DeathSequence()
+    {
+        // alinha o desenho para cima, igual aos quadros da explosão
+        _graphics.transform.rotation = Quaternion.identity;
+        _graphics.color = Color.white;
+
+        if (_deathFrames == null || _deathFrames.Length == 0)
+        {
+            yield return StartCoroutine(FallbackDeath());   // sem quadros: usa o efeito antigo
+            Destroy(gameObject);
+            yield break;
+        }
+
+        if (_screenShakeStrength > 0f && Camera.main != null)
+        {
+            StartCoroutine(ShakeCamera(_deathFrames.Length * _deathFrameTime, _screenShakeStrength));
+        }
+
+        foreach (Sprite frame in _deathFrames)
+        {
+            _graphics.sprite = frame;
+            yield return new WaitForSeconds(_deathFrameTime);
+        }
+
+        Destroy(gameObject);
+    }
+
+    private IEnumerator ShakeCamera(float duration, float magnitude)
+    {
+        Transform cameraTransform = Camera.main.transform;
+        Vector3 original = cameraTransform.position;
+        float elapsed = 0f;
+
+        while (elapsed < duration)
+        {
+            elapsed += Time.deltaTime;
+            float damper = 1f - elapsed / duration;
+            cameraTransform.position = original + (Vector3)(Random.insideUnitCircle * magnitude * damper);
+            yield return null;
+        }
+
+        cameraTransform.position = original;
+    }
+
+    private IEnumerator FallbackDeath()
     {
         for (int i = 0; i < 12; i++)
         {
@@ -268,7 +342,5 @@ public class BossAttackController : MonoBehaviour
             _graphics.color = new Color(1f, 1f, 1f, 1f - t);
             yield return null;
         }
-
-        Destroy(gameObject);
     }
 }

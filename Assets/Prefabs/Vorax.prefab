@@ -341,6 +341,21 @@ MonoBehaviour:
   _telegraphTime: 0.7
   _restTime: 1.5
   _phaseTwoHealth: 0.5
+  _deathFrames:
+  - {fileID: 21300000, guid: f7ca333622c26c74d8517f1457d920f3, type: 3}
+  - {fileID: 21300000, guid: 07043ff64545fe6409d441ae44c9af85, type: 3}
+  - {fileID: 21300000, guid: 0dbbfb10d0c3e614dba51b3624070b7f, type: 3}
+  - {fileID: 21300000, guid: 54f852b297c795b4d90c6d5147960901, type: 3}
+  - {fileID: 21300000, guid: 5cac3e9cd40c8714fba4b0415fa8989b, type: 3}
+  - {fileID: 21300000, guid: 392facb60e5774d42884bb3c9317c941, type: 3}
+  - {fileID: 21300000, guid: d11ff05e3c1efe144bf0cc92666cbec9, type: 3}
+  - {fileID: 21300000, guid: 0e4868d4e8a5ff94686742c258915493, type: 3}
+  - {fileID: 21300000, guid: c2d370b648aa63e4981a03ac2ed6b9d7, type: 3}
+  - {fileID: 21300000, guid: ae558da3a16ceca4faa3ed6c46a608c3, type: 3}
+  - {fileID: 21300000, guid: cf63b6fed27297f4cab2f1f6be2adea7, type: 3}
+  - {fileID: 21300000, guid: 6837adf6640021c40895d134d9d473e6, type: 3}
+  _deathFrameTime: 0.18
+  _screenShakeStrength: 0.25
 --- !u!1 &5439621001378985015
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,0 +1,572 @@
+fileFormatVersion: 2
+guid: 6837adf6640021c40895d134d9d473e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -914083900738528205
+    second: vorax_morte_11_0
+  - first:
+      213: 575595659830986408
+    second: vorax_morte_11_1
+  - first:
+      213: -9028490157919368495
+    second: vorax_morte_11_2
+  - first:
+      213: -8653539625038864702
+    second: vorax_morte_11_3
+  - first:
+      213: -5204733940666446250
+    second: vorax_morte_11_4
+  - first:
+      213: 7892418173237597454
+    second: vorax_morte_11_5
+  - first:
+      213: 537436234716075493
+    second: vorax_morte_11_6
+  - first:
+      213: 2453431108118569137
+    second: vorax_morte_11_7
+  - first:
+      213: 4148261245118443241
+    second: vorax_morte_11_8
+  - first:
+      213: 2829261627609183631
+    second: vorax_morte_11_9
+  - first:
+      213: -9087213190177261919
+    second: vorax_morte_11_10
+  - first:
+      213: -6308643844433447095
+    second: vorax_morte_11_11
+  - first:
+      213: 8121201857181066733
+    second: vorax_morte_11_12
+  - first:
+      213: -6842105866546920998
+    second: vorax_morte_11_13
+  - first:
+      213: 2649186300677578752
+    second: vorax_morte_11_14
+  - first:
+      213: -1712366170101060806
+    second: vorax_morte_11_15
+  - first:
+      213: -6967535143022097339
+    second: vorax_morte_11_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 170
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vorax_morte_11_0
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 681
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c939909858053f0800000000000000
+      internalID: -914083900738528205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_1
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 591
+        width: 107
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a68b76f33decf700800000000000000
+      internalID: 575595659830986408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_2
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 746
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da0b1f490c54b280800000000000000
+      internalID: -9028490157919368495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 744
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce9ac73f8378e780800000000000000
+      internalID: -8653539625038864702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_4
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 600
+        width: 91
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e482c8e0215c7b0800000000000000
+      internalID: -5204733940666446250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 572
+        width: 91
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e051aa24380878d60800000000000000
+      internalID: 7892418173237597454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_6
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 587
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5dca3786b557700800000000000000
+      internalID: 537436234716075493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_7
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 465
+        width: 115
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0ec4018965c0220800000000000000
+      internalID: 2453431108118569137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_8
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 190
+        width: 590
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eeedcebf95919930800000000000000
+      internalID: 4148261245118443241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 582
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85f942d57e834720800000000000000
+      internalID: 2829261627609183631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_10
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 581
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a67d39efbbb3e180800000000000000
+      internalID: -9087213190177261919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_11
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 166
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947f61e19d13378a0800000000000000
+      internalID: -6308643844433447095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_12
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 77
+        width: 134
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de52586af0e44b070800000000000000
+      internalID: 8121201857181066733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_13
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 141
+        width: 95
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1cad427f4fb01a0800000000000000
+      internalID: -6842105866546920998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_14
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 44
+        width: 86
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000e7bb87ecc3c420800000000000000
+      internalID: 2649186300677578752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_15
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 64
+        width: 61
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3beab17a047c38e0800000000000000
+      internalID: -1712366170101060806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vorax_morte_11_16
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 21
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c0e18f3b75e4f90800000000000000
+      internalID: -6967535143022097339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vorax_morte_11_0: -914083900738528205
+      vorax_morte_11_1: 575595659830986408
+      vorax_morte_11_10: -9087213190177261919
+      vorax_morte_11_11: -6308643844433447095
+      vorax_morte_11_12: 8121201857181066733
+      vorax_morte_11_13: -6842105866546920998
+      vorax_morte_11_14: 2649186300677578752
+      vorax_morte_11_15: -1712366170101060806
+      vorax_morte_11_16: -6967535143022097339
+      vorax_morte_11_2: -9028490157919368495
+      vorax_morte_11_3: -8653539625038864702
+      vorax_morte_11_4: -5204733940666446250
+      vorax_morte_11_5: 7892418173237597454
+      vorax_morte_11_6: 537436234716075493
+      vorax_morte_11_7: 2453431108118569137
+      vorax_morte_11_8: 4148261245118443241
+      vorax_morte_11_9: 2829261627609183631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

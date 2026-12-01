@@ -10,6 +10,9 @@ public class BossEntrance : MonoBehaviour
     [SerializeField]
     private float _entranceDuration = 3f;
 
+    [SerializeField]
+    private AudioClip _entranceSound;
+
     public UnityEvent OnEntranceFinished;   // aqui vão entrar a barra de vida e os ataques
 
     private IEnumerator Start()
@@ -19,6 +22,11 @@ public class BossEntrance : MonoBehaviour
 
         Vector2 startPosition = transform.position;
         float elapsed = 0f;
+
+        if (_entranceSound != null && AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySfx(_entranceSound, 1f);
+        }
 
         while (elapsed < _entranceDuration)
         {

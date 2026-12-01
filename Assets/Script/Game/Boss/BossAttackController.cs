@@ -60,13 +60,26 @@ public class BossAttackController : MonoBehaviour
 
     [Header("Animação de morte")]
     [SerializeField]
-    private Sprite[] _deathFrames;
+    private Sprite[] _deathFrames;              // os 12 quadros da explosão (vazio = efeito antigo de piscar)
 
     [SerializeField]
     private float _deathFrameTime = 0.18f;
 
     [SerializeField]
-    private float _screenShakeStrength = 0.25f;   // 0 desliga o tremor de tela
+    private float _screenShakeStrength = 0.25f; // 0 desliga o tremor de tela
+
+    [Header("Sons")]
+    [SerializeField]
+    private AudioClip _shotSound;
+
+    [SerializeField]
+    private AudioClip _chargeSound;
+
+    [SerializeField]
+    private AudioClip _slamSound;
+
+    [SerializeField]
+    private AudioClip _deathSound;
 
     private HealthController _health;
     private BossMovement _movement;
@@ -167,6 +180,8 @@ public class BossAttackController : MonoBehaviour
         Vector2 center = DirectionToPlayer(origin);
         int gap = Random.Range(1, count - 1);   // deixa um vão para o jogador passar
 
+        PlaySound(_shotSound, 0.9f);            // um único som para o leque inteiro
+
         for (int i = 0; i < count; i++)
         {
             if (i == gap)
@@ -177,7 +192,7 @@ public class BossAttackController : MonoBehaviour
             float t = i / (float)(count - 1);
             float angle = Mathf.Lerp(-_fanAngle / 2f, _fanAngle / 2f, t);
             Vector2 direction = Quaternion.Euler(0f, 0f, angle) * center;
-            Fire(origin, direction);
+            Fire(origin, direction, false);
         }
     }
 
@@ -189,6 +204,7 @@ public class BossAttackController : MonoBehaviour
         yield return StartCoroutine(Telegraph(_slamWarningTime * TimeFactor));
 
         Destroy(_activeSlamWarning);
+        PlaySound(_slamSound);
 
         foreach (Collider2D hit in Physics2D.OverlapCircleAll(transform.position, _slamRadius))
         {
@@ -203,6 +219,8 @@ public class BossAttackController : MonoBehaviour
 
     private IEnumerator Telegraph(float duration)
     {
+        PlaySound(_chargeSound, 0.8f);
+
         float elapsed = 0f;
         Color warningColor = new Color(1f, 0.45f, 0.45f);
 
@@ -216,10 +234,15 @@ public class BossAttackController : MonoBehaviour
         _graphics.color = Color.white;
     }
 
-    private void Fire(Vector3 origin, Vector2 direction)
+    private void Fire(Vector3 origin, Vector2 direction, bool playSound = true)
     {
         GameObject projectile = Instantiate(_projectilePrefab, origin, Quaternion.identity);
         projectile.GetComponent<BossProjectile>().Launch(direction, _projectileSpeed, _projectileDamage);
+
+        if (playSound)
+        {
+            PlaySound(_shotSound, 0.7f);
+        }
     }
 
     private Vector2 DirectionToPlayer(Vector3 from)
@@ -232,11 +255,21 @@ public class BossAttackController : MonoBehaviour
         return (_player.position - from).normalized;
     }
 
+    private void PlaySound(AudioClip clip, float volume = 1f)
+    {
+        if (clip != null && AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySfx(clip, volume);
+        }
+    }
+
     // ---------- Morte (ligar no OnDie do HealthController) ----------
 
     public void OnBossDied()
     {
         _dead = true;
+        PlaySound(_deathSound);
+
         StopAllCoroutines();
 
         _movement.enabled = false;
@@ -263,38 +296,19 @@ public class BossAttackController : MonoBehaviour
         StartCoroutine(DeathSequence());
     }
 
-    /*  private IEnumerator DeathSequence()
-        {
-            for (int i = 0; i < 12; i++)
-            {
-                _graphics.color = i % 2 == 0 ? Color.red : Color.white;
-                yield return new WaitForSeconds(0.12f);
-            }
-
-            float t = 0f;
-            while (t < 1f)
-            {
-                t += Time.deltaTime;
-                _graphics.color = new Color(1f, 1f, 1f, 1f - t);
-                yield return null;
-            }
-
-            Destroy(gameObject);
-        }
-
-        */
     private IEnumerator DeathSequence()
     {
-        // alinha o desenho para cima, igual aos quadros da explosão
-        _graphics.transform.rotation = Quaternion.identity;
-        _graphics.color = Color.white;
-
+        // sem os quadros da explosão: mantém o efeito antigo (pisca e some)
         if (_deathFrames == null || _deathFrames.Length == 0)
         {
-            yield return StartCoroutine(FallbackDeath());   // sem quadros: usa o efeito antigo
+            yield return StartCoroutine(FallbackDeath());
             Destroy(gameObject);
             yield break;
         }
+
+        // alinha o desenho para cima, igual aos quadros da explosão
+        _graphics.transform.rotation = Quaternion.identity;
+        _graphics.color = Color.white;
 
         if (_screenShakeStrength > 0f && Camera.main != null)
         {

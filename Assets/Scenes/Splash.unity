@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 519318032}
   - component: {fileID: 519318031}
   - component: {fileID: 519318033}
+  - component: {fileID: 519318034}
   m_Layer: 0
   m_Name: Logo
   m_TagString: Untagged
@@ -207,6 +208,23 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &519318034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519318029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3c75c01b8e6624099b3d3ad039e617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SfxPlayer
+  _clip: {fileID: 8300000, guid: b5c2d6629d4edd749a340a82dd95d69b, type: 3}
+  _volume: 1
+  _pitchVariation: 0
+  _playOnStart: 1
+  _playOnEnable: 0
 --- !u!1 &1223093987
 GameObject:
   m_ObjectHideFlags: 0

@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class Collectable : MonoBehaviour
 {
+    [SerializeField]
+    private AudioClip _pickupSound;
+
     private ICollectableBehaviour _collectableBehaviour;
 
     private void Awake()
@@ -15,6 +18,10 @@ public class Collectable : MonoBehaviour
         if(player != null)
         {
             _collectableBehaviour.OnCollected(player.gameObject);
+            if (_pickupSound != null && AudioManager.Instance != null)
+            {
+                AudioManager.Instance.PlaySfx(_pickupSound, 0.9f);
+            }
             Destroy(gameObject);
         }
 

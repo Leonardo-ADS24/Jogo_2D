@@ -19,6 +19,14 @@ public class EndGameRankingController : MonoBehaviour
     [SerializeField]
     private TMP_Text _scoreText;
 
+    [Header("Som")]
+    [SerializeField]
+    private AudioClip _newRecordSound;       // ex.: jingle_new_record
+
+    [Range(0f, 1f)]
+    [SerializeField]
+    private float _newRecordVolume = 1f;
+
     // Chamar quando a partida terminar (morte ou vitória)
     public void Open()
     {
@@ -28,6 +36,8 @@ public class EndGameRankingController : MonoBehaviour
 
         if (RankingManager.IsHighScore(score))
         {
+            PlayNewRecordSound();
+
             _scoreText.text = $"PONTUAÇÃO: {score}";
             _nameEntryPanel.SetActive(true);
             _nameInput.Select();
@@ -50,6 +60,14 @@ public class EndGameRankingController : MonoBehaviour
     public void Skip()
     {
         GoToMenu(false);
+    }
+
+    private void PlayNewRecordSound()
+    {
+        if (_newRecordSound != null && AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySfx(_newRecordSound, _newRecordVolume);
+        }
     }
 
     private void GoToMenu(bool showRanking)

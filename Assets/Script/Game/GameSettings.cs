@@ -3,6 +3,8 @@ using UnityEngine;
 public static class GameSettings
 {
     private const string VolumeKey = "master_volume";
+    private const string MusicKey = "music_volume";
+    private const string SfxKey = "sfx_volume";
     private const string FullscreenKey = "fullscreen";
 
     public static float MasterVolume
@@ -12,6 +14,31 @@ public static class GameSettings
         {
             PlayerPrefs.SetFloat(VolumeKey, value);
             AudioListener.volume = value;
+            PlayerPrefs.Save();
+        }
+    }
+
+    public static float MusicVolume
+    {
+        get { return PlayerPrefs.GetFloat(MusicKey, 0.7f); }
+        set
+        {
+            PlayerPrefs.SetFloat(MusicKey, value);
+            PlayerPrefs.Save();
+
+            if (AudioManager.Instance != null)
+            {
+                AudioManager.Instance.ApplyVolumes();
+            }
+        }
+    }
+
+    public static float SfxVolume
+    {
+        get { return PlayerPrefs.GetFloat(SfxKey, 1f); }
+        set
+        {
+            PlayerPrefs.SetFloat(SfxKey, value);
             PlayerPrefs.Save();
         }
     }

@@ -37,6 +37,9 @@ public class BossEncounterController : MonoBehaviour
     [SerializeField]
     private float _warningDuration = 3f;
 
+    [SerializeField]
+    private MusicTrigger _victoryMusic;
+
     private bool _started;
 
     public void StartBossEncounter()
@@ -73,6 +76,10 @@ public class BossEncounterController : MonoBehaviour
 
         GameObject boss = Instantiate(_bossPrefab, _bossSpawnPoint.position, Quaternion.Euler(0f, 0f, 180f));
         HealthController bossHealth = boss.GetComponent<HealthController>();
+        if (_victoryMusic != null)
+        {
+            bossHealth.OnDie.AddListener(() => _victoryMusic.PlayAfter(2.6f));
+        }
 
         if (_bossHealthBar != null)
         {

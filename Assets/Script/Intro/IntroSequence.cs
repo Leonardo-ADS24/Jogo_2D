@@ -42,6 +42,14 @@ public class IntroSequence : MonoBehaviour
     [SerializeField]
     private string _nextScene = "Main Menu";
 
+    [Header("Som")]
+    [SerializeField]
+    private AudioClip _slideSound;           // ex.: sfx_intro_slide (toca a cada nova imagem)
+
+    [Range(0f, 1f)]
+    [SerializeField]
+    private float _slideSoundVolume = 0.6f;
+
     private bool _skipAll;
 
     private IEnumerator Start()
@@ -55,6 +63,8 @@ public class IntroSequence : MonoBehaviour
             _slideText.maxVisibleCharacters = 0;
             _slideImage.rectTransform.localScale = Vector3.one;
 
+            PlaySlideSound();
+
             yield return Fade(0f, 1f);
             yield return ShowSlide(slide);
 
@@ -67,6 +77,14 @@ public class IntroSequence : MonoBehaviour
         }
 
         SceneManager.LoadScene(_nextScene);
+    }
+
+    private void PlaySlideSound()
+    {
+        if (_slideSound != null && AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySfx(_slideSound, _slideSoundVolume);
+        }
     }
 
     private IEnumerator ShowSlide(IntroSlide slide)

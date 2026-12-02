@@ -91,6 +91,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1315493872319578883, guid: cb2fc8f9b5a59bb4089e4e605efbf639, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3018258016668188913}
+    - targetCorrespondingSourceObject: {fileID: 1315493872319578883, guid: cb2fc8f9b5a59bb4089e4e605efbf639, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1628149486469481061}
   m_SourcePrefab: {fileID: 100100000, guid: cb2fc8f9b5a59bb4089e4e605efbf639, type: 3}
 --- !u!1 &8544870949905193128 stripped
 GameObject:
@@ -110,3 +113,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponCollectableBehaviour
   _weapon: {fileID: 11400000, guid: 63ef9185495e6034b9fc3141727dc696, type: 2}
+--- !u!114 &-1628149486469481061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8544870949905193128}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3c75c01b8e6624099b3d3ad039e617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SfxPlayer
+  _clip: {fileID: 8300000, guid: c2c29c45fcaf90545a9f7067d6053ee2, type: 3}
+  _volume: 1
+  _pitchVariation: 0
+  _playOnStart: 0
+  _playOnEnable: 0

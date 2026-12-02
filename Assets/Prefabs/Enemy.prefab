@@ -114,6 +114,7 @@ GameObject:
   - component: {fileID: -7354247804549602788}
   - component: {fileID: 2662064387834602601}
   - component: {fileID: 4345237508986109762}
+  - component: {fileID: -7062470924918362503}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -446,3 +447,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawnController
   _enemyAttributes: {fileID: 11400000, guid: ca1a5da03e02f504ab7ed06c169a6c00, type: 2}
+--- !u!114 &-7062470924918362503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7865965366148141774}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e29622d3c3696864da91d95860f43835, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterSfx
+  _hitClip: {fileID: 8300000, guid: 4d40c55db34428145a1e40d68ed18717, type: 3}
+  _deathClip: {fileID: 8300000, guid: 143a2b489743cd24d94c75504ed70f49, type: 3}
+  _hitVolume: 0.5
+  _deathVolume: 0.8
+  _pitchVariation: 0.08

@@ -246,6 +246,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossEntrance
   _targetPosition: {x: 0, y: 2}
   _entranceDuration: 3
+  _entranceSound: {fileID: 0}
   OnEntranceFinished:
     m_PersistentCalls:
       m_Calls:
@@ -356,6 +357,10 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6837adf6640021c40895d134d9d473e6, type: 3}
   _deathFrameTime: 0.18
   _screenShakeStrength: 0.25
+  _shotSound: {fileID: 8300000, guid: 1681bd8a4bf61054bb02f7a35393b53c, type: 3}
+  _chargeSound: {fileID: 8300000, guid: 5580c3ab95ef00444a498507b601e929, type: 3}
+  _slamSound: {fileID: 8300000, guid: 626e346746f31194b8c201817256dcd6, type: 3}
+  _deathSound: {fileID: 8300000, guid: d1ca8f8ce9f705a4aaa2eb4c918cbb64, type: 3}
 --- !u!1 &5439621001378985015
 GameObject:
   m_ObjectHideFlags: 0

@@ -91,6 +91,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1315493872319578883, guid: cb2fc8f9b5a59bb4089e4e605efbf639, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4479047883700271308}
+    - targetCorrespondingSourceObject: {fileID: 1315493872319578883, guid: cb2fc8f9b5a59bb4089e4e605efbf639, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7910124475745893632}
   m_SourcePrefab: {fileID: 100100000, guid: cb2fc8f9b5a59bb4089e4e605efbf639, type: 3}
 --- !u!1 &1577600327668320187 stripped
 GameObject:
@@ -112,3 +115,20 @@ MonoBehaviour:
   _invincibillityDuration: 10
   _invincibillityColor: {r: 1, g: 1, b: 1, a: 0.5882353}
   _numberOfFlashes: 30
+--- !u!114 &7910124475745893632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1577600327668320187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3c75c01b8e6624099b3d3ad039e617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SfxPlayer
+  _clip: {fileID: 8300000, guid: ee2dfad7ca7906044a1cf08fab45e309, type: 3}
+  _volume: 1
+  _pitchVariation: 0
+  _playOnStart: 0
+  _playOnEnable: 0
